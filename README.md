@@ -103,7 +103,6 @@ flowchart TD
     streamlit run frontend/app.py
    ```
 ## Images
-![Dashboard](images/dashboard.png)
 ![Expense Form](images/expense_form.png)
 ![Analytics](images/analytics.png)
 
