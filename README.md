@@ -29,8 +29,6 @@ A modern, scalable **Expense Tracking & Management System** designed to help use
 - 🔹 [Setup Instructions](#-setup-instructions)
 - 🔹 [Run the Application](#-run-the-application)
 - 🔹 [Images](#-images)
-- 🔹 [Tech Stack](#-tech-stack)
-- 🔹 [Future Enhancements](#-future-enhancements)
 
 ---
 
@@ -64,35 +62,23 @@ The system follows a **client–server architecture** ensuring modularity, maint
 - **README.md**: Provides an overview and instructions for the project.
 ---
 ## 🔄 Application Flow
-+--------+
-| User |
-+--------+
-|
-v
-+-----------------------+
-| Streamlit Frontend UI |
-+-----------------------+
-|
-v
-+-----------------------+
-| FastAPI REST Backend |
-+-----------------------+
-|
-v
-+-----------------------+
-| Database (Storage) |
-+-----------------------+
-|
-v
-+-----------------------+
-| Processed Response |
-+-----------------------+
-|
-v
-+-----------------------+
-| UI Visualization |
-+-----------------------+
 
+```mermaid
+flowchart TD
+    U([👤 User])
+    S([🖥️ Streamlit Frontend (UI)])
+    F([⚙️ FastAPI Backend (REST APIs)])
+    D[(🗄️ Database - Persistent Storage)]
+    R([🔄 Processed Response])
+    V([📊 UI Visualization])
+
+    U --> S
+    S --> F
+    F --> D
+    D --> R
+    R --> V
+    V --> U
+ ```
 ## Setup Instructions
 
 1. **Clone the repository**:
