@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Expense Management System
 
 This project is an expense management system that consists of a Streamlit frontend application and a FastAPI backend server.
@@ -31,3 +32,6 @@ This project is an expense management system that consists of a Streamlit fronte
    ```commandline
     streamlit run frontend/app.py
    ```
+=======
+# Expense_tracking_system
+>>>>>>> a2b7702dd7d0dc063ccc5f9cb082ecdfef848568
