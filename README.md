@@ -63,14 +63,17 @@ The system follows a **client–server architecture** ensuring modularity, maint
 ---
 ## 🔄 Application Flow
 
+```md
+## 🔄 Application Flow
+
 ```mermaid
 flowchart TD
-    U([👤 User])
-    S([🖥️ Streamlit Frontend (UI)])
-    F([⚙️ FastAPI Backend (REST APIs)])
-    D[(🗄️ Database - Persistent Storage)]
-    R([🔄 Processed Response])
-    V([📊 UI Visualization])
+    U((User))
+    S[Streamlit Frontend (UI)]
+    F[FastAPI Backend (REST APIs)]
+    D[(Database Storage)]
+    R[Processed Response]
+    V[UI Visualization]
 
     U --> S
     S --> F
@@ -78,6 +81,7 @@ flowchart TD
     D --> R
     R --> V
     V --> U
+
  ```
 ## Setup Instructions
 
